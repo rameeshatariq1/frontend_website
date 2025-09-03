@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>pentaCart - Online Shopping</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family:cursive;
+            line-height: 1.6;
+        }
+
+        /* Navigation */
+        nav {
+            background: #2c3e50;
+            padding: 20px;
+           
+        }
+
+        nav img {
+            height: 60px;
+            float: left;
+        }
+
+        .nav-links {
+            float: left;
+        }
+
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            margin: 0 20px;
+            padding: 65px;
+        }
+
+        /* Hero Section */
+        .hero {
+            padding: 80px 20px;
+            background: #dfe7ea;
+            text-align: center;
+        }
+
+        .hero img {
+            max-width: 30%;
+            margin: 20px auto;
+            display: block;
+            border-radius: 10px;
+            background-size: cover;
+        }
+
+        /* Categories Section */
+        .categories {
+            padding: 30px 20px;
+            text-align: center;
+        }
+
+        .category-card {
+            background: white;
+            padding: 30px;
+            margin: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .category-card img {
+            width: 100%;
+            max-height: 250px;
+            object-fit: cover;
+            border-radius: 5px;
+        }
+
+        /* Footer */
+        footer {
+            background: #34495e;
+            color: white;
+            padding: 30px 20px;
+            margin-top: 40px;
+        }
+
+        .footer-section {
+            margin: 20px 0;
+        }
+
+        input[type="email"] {
+            padding: 8px;
+            margin: 10px 0;
+            width: 200px;
+        }
+
+        button {
+            padding: 8px 20px;
+            background: #e67e22;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: all;
+            transition-duration: 1s;
+            
+        }
+        button:hover{
+            background-color: bisque;
+            color:#e67e22
+           
+        }
+
+        @media (min-width: 768px) {
+            .category-container {
+                display: grid;
+                grid-template-columns: repeat(3, 1fr);
+                gap: 20px;
+            }
+            
+            .footer-content {
+                display: grid;
+                grid-template-columns: repeat(3, 1fr);
+                gap: 30px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <img src="cartlogo.png" alt="Shopping Cart Logo">
+        <div class="nav-links">
+            <a href="#">Home</a>
+            <a href="#">Products</a>
+            <a href="#">Contact</a>
+            <a href="#">Details</a>
+            <a href="#">About us</a>
+        </div>
+        <div style="clear: both;"></div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h1>Welcome to PentaCart</h1>
+        <p>Discover Amazing Deals on Your Favorite Products</p>
+        <button>Start Shopping</button>
+        <button>New Arrivals</button>
+        <img src="cartbanner.jpg" alt="Online shopping concept">
+    </section>
+
+    <!-- Product Categories -->
+    <section class="categories">
+        <h2>Popular Categories</h2>
+        <p>Explore our wide range of products</p>
+        
+        <div class="category-container">
+            <div class="category-card">
+                <img src="electronics.png" alt="Electronics">
+                <h3>Electronics</h3>
+                <p>Latest gadgets and devices</p>
+            </div>
+            <div class="category-card">
+            <img src="fashion.png" alt="Fashion">
+                <h3>Fashion</h3>
+                <p>Trending clothes & accessories</p>
+            </div>
+            <div class="category-card">
+                <img src="home decor.png" alt="Home Decor">
+                <h3>Home Decor</h3>
+                <p>Beautiful home essentials</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>About PentaCart</h4>
+                <p>Your one-stop online shopping destination</p>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <p><a href="#" style="color: white;">Track Order</a></p>
+                <p><a href="#" style="color: white;">Returns Policy</a></p>
+                <p><a href="#" style="color: white;">FAQ</a></p>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Newsletter</h4>
+                <input type="email" placeholder="Enter your email">
+                <button>Subscribe</button>
+            </div>
+        </div>
+        
+        <div style="text-align: center; margin-top: 30px;">
+            <p>&copy; 2025 PentaCart - Online Shopping Platform</p>
+        </div>
+    </footer>
+</body>
+</html>
